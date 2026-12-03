@@ -4,7 +4,7 @@
 
 **A one-tap launcher for The Forest on Android**
 
-![status](https://img.shields.io/badge/status-alpha%200.1-orange) ![platform](https://img.shields.io/badge/platform-Android%208%2B-green) ![license](https://img.shields.io/badge/license-GPL--3.0-blue)
+![status](https://img.shields.io/badge/status-alpha%200.2-orange) ![platform](https://img.shields.io/badge/platform-Android%208%2B-green) ![license](https://img.shields.io/badge/license-GPL--3.0-blue)
 
 </div>
 
@@ -12,7 +12,8 @@
 - Animated forest home screen, English / العربية
 - Pick your game folder once, then press **Play**
 - Graphics driver, quality (1080 / 720 / 580), FPS limit (Unlimited–30), Potato mode
-- In-game menu on Back: mute sound, show FPS, exit
+- In-game menu on Back: mute sound, show FPS, logs, exit
+- Compatibility mode for Mali / Exynos / MediaTek phones
 - Original background soundtrack (can be switched off)
 
 ## Install
